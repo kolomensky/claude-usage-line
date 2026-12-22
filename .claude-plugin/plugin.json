@@ -1,0 +1,8 @@
+{
+  "name": "usage-line",
+  "version": "0.8.1",
+  "description": "A line above the prompt with the context fill and the plan limits: a ring for each, the time left and the moment of the reset",
+  "author": { "name": "Evgeny Kolomensky", "url": "https://github.com/kolomensky" },
+  "repository": "https://github.com/kolomensky/claude-usage-line",
+  "types": "./types/index.d.ts"
+}

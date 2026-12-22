@@ -1,0 +1,12 @@
+{
+  "name": "claude-usage-line",
+  "description": "usage-line, a Claude Code mod that keeps context and plan limits in sight",
+  "owner": { "name": "Evgeny Kolomensky" },
+  "plugins": [
+    {
+      "name": "usage-line",
+      "source": "./",
+      "description": "A line above the prompt with the context fill and the plan limits"
+    }
+  ]
+}
