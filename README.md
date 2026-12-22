@@ -83,3 +83,7 @@ Check a change with:
 claude plugin validate .
 claude plugin test .
 ```
+
+## License
+
+[MIT](LICENSE)
